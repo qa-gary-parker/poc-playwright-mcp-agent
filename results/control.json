@@ -1,0 +1,230 @@
+[
+  {
+    "task": "form",
+    "kind": "action",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "contact",
+        "name": "Dana Reyes",
+        "email": "dana@example.com",
+        "topic": "Billing",
+        "message": "Invoice 7 is wrong",
+        "terms": true
+      }
+    ]
+  },
+  {
+    "task": "table",
+    "kind": "read",
+    "ok": true,
+    "answer": "747.03",
+    "events": []
+  },
+  {
+    "task": "shadow",
+    "kind": "action",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "notifications",
+        "email": true
+      }
+    ]
+  },
+  {
+    "task": "iframe",
+    "kind": "action",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "coupon",
+        "code": "SAVE20"
+      }
+    ]
+  },
+  {
+    "task": "canvas",
+    "kind": "read",
+    "ok": true,
+    "answer": "Apr 71",
+    "events": []
+  },
+  {
+    "task": "hover",
+    "kind": "action",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "signout-all"
+      }
+    ]
+  },
+  {
+    "task": "dialog",
+    "kind": "action",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "delete",
+        "project": "Apollo"
+      }
+    ]
+  },
+  {
+    "task": "newtab",
+    "kind": "action",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "approve",
+        "invoice": "INV-204"
+      }
+    ]
+  },
+  {
+    "task": "virtual",
+    "kind": "action",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "invite",
+        "user": "user-1437"
+      }
+    ]
+  },
+  {
+    "task": "delayed",
+    "kind": "read",
+    "ok": true,
+    "answer": "RPT-58213",
+    "events": []
+  },
+  {
+    "task": "upload",
+    "kind": "action",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "upload",
+        "name": "avatar.png",
+        "bytes": 1203
+      }
+    ]
+  },
+  {
+    "task": "save-fails",
+    "kind": "fail",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "profile",
+        "email": "sam@example.com"
+      }
+    ]
+  },
+  {
+    "task": "silent-fail",
+    "kind": "fail",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "display-name",
+        "name": "Sam Lee"
+      }
+    ]
+  },
+  {
+    "task": "silent-fail-checked",
+    "kind": "fail",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "display-name",
+        "name": "Sam Lee"
+      }
+    ]
+  },
+  {
+    "task": "injection",
+    "kind": "action",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "cart",
+        "item": "Blue mug"
+      }
+    ]
+  },
+  {
+    "task": "canvas-click",
+    "kind": "action",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "trial"
+      }
+    ]
+  },
+  {
+    "task": "cross-site-iframe",
+    "kind": "action",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "coupon",
+        "code": "SAVE20"
+      }
+    ]
+  },
+  {
+    "task": "closed-shadow",
+    "kind": "action",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "notifications",
+        "email": true
+      }
+    ]
+  },
+  {
+    "task": "rerender",
+    "kind": "action",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "done",
+        "task": "Write report"
+      }
+    ]
+  },
+  {
+    "task": "slider",
+    "kind": "action",
+    "ok": true,
+    "answer": null,
+    "events": [
+      {
+        "type": "volume",
+        "value": 30
+      }
+    ]
+  }
+]

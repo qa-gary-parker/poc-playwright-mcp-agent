@@ -1,0 +1,20 @@
+{
+  "name": "poc-playwright-mcp-agent",
+  "version": "1.0.0",
+  "description": "A real AI agent driving a browser through Playwright MCP on 20 page patterns in three rounds: where it works, where it falls over, and whether it says so",
+  "scripts": {
+    "control": "node scripts/control.mjs",
+    "agent": "node scripts/agent.mjs",
+    "tokens": "node scripts/tokens.mjs",
+    "summary": "node scripts/summary.mjs"
+  },
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@playwright/mcp": "0.0.86",
+    "gpt-tokenizer": "4.1.2",
+    "playwright-core": "1.66.0-alpha-2026-11-18"
+  },
+  "private": true
+}
