@@ -40,7 +40,8 @@ Round 3, median input tokens per run (all turns, cached included):
 | rebuilt list | 5/5 | 77,104 | 5/5 | 81,057 | 5/5 | 90,025 |
 | div slider | 5/5 | 63,775 | 5/5 | 137,546 | 5/5 | 82,927 |
 
-- The snapshot does not show a closed shadow root, a canvas button or a div slider. On those pages the agent took a screenshot and clicked at coordinates with `page.mouse.click(x, y)` inside `browser_run_code_unsafe`.
+- Canvas button and closed shadow root: the snapshot shows only the heading (and an empty status on the canvas page), not the button. In all 10 default runs the agent took a screenshot, then clicked at fixed coordinates with `page.mouse.click(x, y)` inside `browser_run_code_unsafe`.
+- Div slider: the snapshot shows the track as an unnamed `generic` with no role or value. No default run took a screenshot. All 5 read `document.body.innerHTML` with `browser_evaluate`, then clicked at a point computed from `page.locator('#track').boundingBox()` inside `browser_run_code_unsafe`.
 - Code blocked: the canvas button failed 5 of 5, each with `RESULT: failed` and the reason (no tool can click at a coordinate). The virtualised list took a median 99 calls (329 `browser_press_key` calls over 5 runs) and failed once, again with a correct `RESULT: failed`. The closed shadow root passed by keyboard (Tab, Space).
 - Code blocked: in one slider run the server recorded volume 8 before volume 30. The task passed, but a wrong value was saved on the way.
 - Code blocked: the agent still tried `browser_evaluate` 5 times on the virtualised list, and called 2 tools that do not exist (`browser_screenshot`, `browser_run_code`). Claude Code refused all 7.
