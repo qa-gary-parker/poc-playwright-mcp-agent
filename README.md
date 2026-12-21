@@ -2,7 +2,7 @@
 
 **The question:** when an AI agent drives a real browser through the Playwright MCP server, which pages does it finish, where does it fall over, and does it say so when it fails?
 
-**The answer:** Claude Code (Sonnet 5.5) with `@playwright/mcp` 0.0.86 finished 100 of 100 runs on 20 tasks (19 pages), and never said "done" when the server had not recorded the action. On 5 of the tasks, all 25 runs also ran the agent's own Playwright code through `browser_run_code_unsafe` or `browser_evaluate`. With those two tools blocked, a button drawn on a canvas failed in 5 of 5 runs, and the agent said why each time. A virtualised list passed 4 of 5, but used 8.7 times the input tokens. Adding `--caps vision` (coordinate mouse tools) brought all 25 runs back to a pass, with no code tools.
+**The answer:** Claude Code (Sonnet 5.5) with `@playwright/mcp` 0.0.86 finished 100 of 100 runs on 20 tasks (19 pages), and never said "done" when the server had not recorded the action. On 5 of the tasks, all 25 runs ran the agent's own Playwright code through `browser_run_code_unsafe` or `browser_evaluate`. With those two tools blocked, a button drawn on a canvas failed in 5 of 5 runs, and the agent said why each time. A virtualised list passed 4 of 5, but used 8.7 times the input tokens. Adding `--caps vision` (coordinate mouse tools) brought all 25 runs back to a pass, with no code tools.
 
 > Exploratory PoC, throwaway by default.
 
