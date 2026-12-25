@@ -101,3 +101,12 @@ npm run summary
 ```
 
 MIT. Independent experiment; no affiliation with the Playwright team.
+
+<!-- links:start -->
+## Links
+
+- Write-up: [Playwright MCP in Practice: 150 Agent Runs, Zero False Successes](https://garyparker.dev/blog/playwright-mcp-in-practice)
+- Video: [youtu.be/9-efdN5_AHs](https://youtu.be/9-efdN5_AHs)
+- More experiments: [garyparker.dev/measured](https://garyparker.dev/measured)
+- Newsletter: [garyparker.dev/newsletter](https://garyparker.dev/newsletter)
+<!-- links:end -->
